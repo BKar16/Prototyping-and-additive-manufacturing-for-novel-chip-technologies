@@ -13,7 +13,7 @@ Elena Bencurova<sup>1</sup>, Bipasa Kar<sup>1</sup>, Aman Akash<sup>1</sup>, Ale
 7. Julius-Maximilians-Universität Würzburg, Institut für Informatik, M2, Raum BH012, Am Hubland, 97074 Würzburg, Germany
 8. Molecular Systems Biology, Meyerhofstraße 1, 69117 Heidelberg, Germany
 
-\* Corresponding author: Thomas Dandekar, [e-mail address]
+\* Corresponding author: Thomas Dandekar, Thomas.Dandekar@uni-wuerzburg.de
 
 ---
 
@@ -24,9 +24,9 @@ This repository contains the supplementary material for the manuscript above. Th
 
 | File | Description |
 |---|---|
-| `Supplementary_Material_Virtual_Manufacturing.pdf` | Supplementary text, methods and figure legends: design of light-gating domains (BLUF, LOV), PROSimat design software, nanocellulose conductivity titration (iodine and graphene oxide), miniaturization potential, DNA wires, BLUF-GFP fluorescence monitoring, BLUF-exonuclease assay, light-gated enzymes for additive manufacturing, and microfluidic operation |
-| `Figures_Virtual_Manufacturing.pptx` | Original figures of the manuscript |
-| `Conductivity_Nanocellulose_Measurements.xlsx` | Raw conductivity measurements of bacterial nanocellulose treated with iodine and graphene oxide at different concentrations (triplicates, Laqua Twin, Horiba) |
+| `VirtualManufacturingSuppl1ed.pdf` | Supplementary text, methods and figure legends: design of light-gating domains (BLUF, LOV), PROSimat design software, nanocellulose conductivity titration (iodine and graphene oxide), miniaturization potential, DNA wires, BLUF-GFP fluorescence monitoring, BLUF-exonuclease assay, light-gated enzymes for additive manufacturing, and microfluidic operation |
+| `Figures virtual manufacturng [Automatisch gespeichert].pptx` | Original figures of the manuscript |
+| `Conductivity Nanocellulose measurements.xlsx` | Raw conductivity measurements of bacterial nanocellulose treated with iodine and graphene oxide at different concentrations (triplicates, Laqua Twin, Horiba) |
 
 
 ## License
