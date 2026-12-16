@@ -1,4 +1,4 @@
-# -Prototyping-and-manufacturing-novel-chip-technology-tree-main
+# Prototyping-and-manufacturing-novel-chip-technology-tree-main
 Title : The multi-layered nanocellulose chip: A game changer for chip technology, labs-on-a-chip and biomedical applications
 
 Elena Bencurova1, Bipasa Kar1, Aman Akash1, Alexander Hilgarth2, Scotty Cracknell3,4, Mark Staiger5, Volker Nock3, Renwick Dobson4,6 , Matthias Jung7, Thomas Dandekar1,8,* 
