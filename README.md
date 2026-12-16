@@ -39,8 +39,7 @@ Bacterial nanocellulose was extracted from a SCOBY membrane (symbiotic culture o
 ## Citation
 If you use these materials, please cite:
 
-> Bencurova E, Kar B, Akash A, Hilgarth A, Cracknell S, Staiger M, Nock V, Dobson R, Jung M, Dandekar T. *Prototyping and additive manufacturing of nanocellulose, DNA, current/light-gated and monitoring proteins for novel chip technologies.* [Journal, year, DOI – to be added on publication]
-
+Bencurova, E., Kar, B., Akash, A., Hilgarth, A., Cracknell, S., Staiger, M., Nock, V., Dobson, R., Jung, M., & Dandekar, T. (2026). The multi-layered nanocellulose chip: A game changer for chip technology, labs-on-a-chip and biomedical applications. [Journal, year, DOI – to be added on publication]
 ## Contact
 For questions about the data, please contact the corresponding author, Thomas Dandekar (*corresponding author: dandekar@biozentrum.uni-wuerzburg.de)
 
